@@ -1,0 +1,33 @@
+{
+  "backedUpAt": "2026-12-06T05:52:32.122Z",
+  "reason": "updated",
+  "commit": "657fb4890cc7f67d85924802695f8e5c4d26f7b3",
+  "product": {
+    "id": "ln0004",
+    "slug": "ln0004",
+    "name": "Long Necklace",
+    "category": "long-necklace",
+    "metal": "",
+    "purity": "",
+    "size": "",
+    "price": 899,
+    "mrp": 0,
+    "makingCharges": 0,
+    "stock": 0,
+    "lowStockThreshold": 5,
+    "trackInventory": true,
+    "customTag": "",
+    "chainOption": false,
+    "chainCharge": 0,
+    "bestseller": false,
+    "newArrival": true,
+    "featured": false,
+    "rating": 0,
+    "reviews": 0,
+    "images": [
+      "/uploads/ln0004.webp"
+    ],
+    "desc": "",
+    "status": "published"
+  }
+}
