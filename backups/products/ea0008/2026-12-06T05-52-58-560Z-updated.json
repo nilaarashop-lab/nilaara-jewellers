@@ -1,0 +1,33 @@
+{
+  "backedUpAt": "2026-12-06T05:52:58.560Z",
+  "reason": "updated",
+  "commit": "7f96daec052bcc85d6aa55564342850c3481ec67",
+  "product": {
+    "id": "ea0008",
+    "slug": "ea0008",
+    "name": "Earrings",
+    "category": "earrings",
+    "metal": "",
+    "purity": "",
+    "size": "",
+    "price": 460,
+    "mrp": 0,
+    "makingCharges": 0,
+    "stock": 1,
+    "lowStockThreshold": 5,
+    "trackInventory": true,
+    "customTag": "",
+    "chainOption": false,
+    "chainCharge": 0,
+    "bestseller": false,
+    "newArrival": true,
+    "featured": false,
+    "rating": 0,
+    "reviews": 0,
+    "images": [
+      "/uploads/ea0008.webp"
+    ],
+    "desc": "",
+    "status": "published"
+  }
+}
